@@ -1,0 +1,54 @@
+/* [project]/web3/web3_simple_demo/web/app/components/UploadImage/index.module.css [app-client] (css) */
+.index-module__83RO4q__upload_wrap {
+  display: flex;
+}
+
+.index-module__83RO4q__upload_img .index-module__83RO4q__img {
+  color: #8127da;
+  cursor: pointer;
+  border: 2px dashed #8127da;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  width: 120px;
+  height: 120px;
+  font-weight: bold;
+  display: flex;
+  position: relative;
+}
+
+.index-module__83RO4q__upload_img .index-module__83RO4q__img .index-module__83RO4q__img_input {
+  opacity: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+
+.index-module__83RO4q__upload_img .index-module__83RO4q__img .index-module__83RO4q__img_url {
+  border-radius: 4px;
+  width: 106px;
+  height: 106px;
+  position: absolute;
+  top: 6px;
+  left: 6px;
+}
+
+.index-module__83RO4q__upload_img .index-module__83RO4q__img .index-module__83RO4q__upload_icon {
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+}
+
+.index-module__83RO4q__result_box {
+  padding-top: 10px;
+  padding-left: 20px;
+}
+
+.index-module__83RO4q__result_box .index-module__83RO4q__result_item {
+  width: 500px;
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+/*# sourceMappingURL=web3_web3_simple_demo_web_app_components_UploadImage_index_module_css_bad6b30c._.single.css.map*/

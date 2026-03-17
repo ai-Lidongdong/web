@@ -1,0 +1,42 @@
+/* [project]/web3/web3_simple_demo/web/app/nft/addNft/page.module.css [app-client] (css) */
+.page-module__onVRIq__talbe_box {
+  background-color: #fff;
+  border-radius: 10px;
+  width: 800px;
+  min-height: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.page-module__onVRIq__talbe_box .page-module__onVRIq__header {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.page-module__onVRIq__talbe_box .page-module__onVRIq__upload_img {
+  height: 150px;
+}
+
+.page-module__onVRIq__talbe_box .page-module__onVRIq__upload_img .page-module__onVRIq__img {
+  color: #8127da;
+  border: 2px dashed #8127da;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  width: 120px;
+  height: 120px;
+  font-weight: bold;
+  display: flex;
+}
+
+.page-module__onVRIq__talbe_box .page-module__onVRIq__upload_img .page-module__onVRIq__img img {
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+}
+
+.page-module__onVRIq__talbe_box .page-module__onVRIq__form {
+  padding-top: 30px;
+}
+
+/*# sourceMappingURL=web3_web3_simple_demo_web_app_nft_addNft_page_module_css_bad6b30c._.single.css.map*/

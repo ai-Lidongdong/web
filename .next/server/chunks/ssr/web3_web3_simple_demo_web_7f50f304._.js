@@ -1,0 +1,3 @@
+module.exports=[598101,a=>{"use strict";a.s(["Button",()=>b.default]);var b=a.i(958584)},284309,a=>{"use strict";a.s(["usePrivy",()=>b.u]);var b=a.i(923775)},108183,a=>{"use strict";a.s(["default",()=>e]);var b=a.i(69332),c=a.i(284309),d=a.i(598101);let e=()=>{let{login:a,authenticated:e,logout:f}=(0,c.usePrivy)(),g=async()=>{await a()};return(0,b.jsx)("div",{className:"font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20",children:(0,b.jsx)(d.Button,{type:"primary",onClick:g,children:"登录"})})}}];
+
+//# sourceMappingURL=web3_web3_simple_demo_web_7f50f304._.js.map

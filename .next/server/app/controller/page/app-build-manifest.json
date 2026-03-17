@@ -1,0 +1,31 @@
+{
+  "pages": {
+    "/controller/page": [
+      "static/chunks/4e7bfec268fa3e56.js",
+      "static/chunks/e38b018a592b5fcd.js",
+      "static/chunks/21c421750d4281bf.js",
+      "static/chunks/b10dbaa0b4250963.js",
+      "static/chunks/512e92d3b6ed58dd.js",
+      "static/chunks/76f9702463418bd2.js",
+      "static/chunks/770bcaa14aa74a46.js",
+      "static/chunks/3a86690b57a1e26f.js",
+      "static/chunks/79540580397a12ac.js",
+      "static/chunks/b04936abaa91adf4.js",
+      "static/chunks/fe52e43af9c2e5a0.js",
+      "static/chunks/e7f7b6ec03223d20.js",
+      "static/chunks/471fc1a2428b1a09.js",
+      "static/chunks/1ba84ca38a349188.css",
+      "static/chunks/163f657a16afbe5e.css",
+      "static/chunks/c883258d55036533.js",
+      "static/chunks/0b074ade89501b50.js",
+      "static/chunks/eeb2922b469dfe69.js",
+      "static/chunks/7fcd2e070904ad7d.js",
+      "static/chunks/108970ddf9d39883.js",
+      "static/chunks/7186e79faf7c4404.js",
+      "static/chunks/338b7cb8e2433f0e.js",
+      "static/chunks/b46c1651da37d06d.js",
+      "static/chunks/0c8f7480ead256c4.js",
+      "static/chunks/turbopack-2e627b82c76ef11e.js"
+    ]
+  }
+}

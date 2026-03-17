@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///Users/lidongdong/web3/web3_simple_demo/web/app/nft/order/page.module.css"],"sourcesContent":[".box_wrap {\n    min-height: 100vh;\n    background-color: #fff;\n}\n.main {\n    width:100%;\n    text-align: center;\n    padding-top: 100px;\n}\n.input {\n    margin: 30px 0;\n}\n.please_login {\n    width:100%;\n    height:500px;\n    text-align: center;\n    padding-top: 200px;\n}\n.text {\n    width: 100px;margin: 20px;\n}\n.nft_img {\n    width: 10px;\n    height: 10px;\n}"],"names":[],"mappings":"AAAA;;;;;AAIA;;;;;;AAKA;;;;AAGA;;;;;;;AAMA;;;;;AAGA","debugId":null}}]
+}

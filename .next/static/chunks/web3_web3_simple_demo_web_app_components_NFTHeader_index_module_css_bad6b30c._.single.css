@@ -1,0 +1,85 @@
+/* [project]/web3/web3_simple_demo/web/app/components/NFTHeader/index.module.css [app-client] (css) */
+.index-module__LnmBpq__nft_header {
+  text-align: right;
+  box-sizing: border-box;
+  background: "#242222ff";
+  height: 8vh;
+  padding: 5px 20px;
+  background-color: #222426 !important;
+}
+
+.index-module__LnmBpq__logined {
+  justify-content: space-between;
+  display: flex;
+}
+
+.index-module__LnmBpq__user {
+  color: #fff;
+  border-radius: 6px;
+  align-items: center;
+  padding: 0 10px;
+  display: flex;
+}
+
+.index-module__LnmBpq__user .index-module__LnmBpq__wallet_icon {
+  width: 30px;
+  color: #fff !important;
+}
+
+.index-module__LnmBpq__user .index-module__LnmBpq__address {
+  width: 110px;
+}
+
+.index-module__LnmBpq__logout_icon {
+  vertical-align: middle;
+  color: #4b0e0e;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.index-module__LnmBpq__logout span {
+  vertical-align: middle;
+  color: red;
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+.index-module__LnmBpq__unlogin {
+  font-size: #fff;
+  flex-direction: row-reverse;
+  align-items: center;
+  height: 100%;
+  display: flex;
+}
+
+.index-module__LnmBpq__unlogin .index-module__LnmBpq__connect_text {
+  color: #fff;
+  border-radius: 6px;
+  height: 40px;
+  padding: 0 10px;
+  line-height: 40px;
+}
+
+.index-module__LnmBpq__unlogin .index-module__LnmBpq__line {
+  background-color: #3b3434;
+  width: 1px;
+  height: 30px;
+  margin: 0 10px;
+}
+
+.index-module__LnmBpq__unlogin .index-module__LnmBpq__wallet_box {
+  text-align: center;
+  border-radius: 6px;
+  align-items: center;
+  width: 40px;
+  height: 26px;
+  padding: 0 10px;
+  display: flex;
+}
+
+.index-module__LnmBpq__unlogin .index-module__LnmBpq__wallet_box img {
+  width: 22px;
+  height: 22px;
+}
+
+/*# sourceMappingURL=web3_web3_simple_demo_web_app_components_NFTHeader_index_module_css_bad6b30c._.single.css.map*/

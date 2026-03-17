@@ -1,0 +1,34 @@
+/* [project]/web3/web3_simple_demo/web/app/nft/order/page.module.css [app-client] (css) */
+.page-module__fG-llW__box_wrap {
+  background-color: #fff;
+  min-height: 100vh;
+}
+
+.page-module__fG-llW__main {
+  text-align: center;
+  width: 100%;
+  padding-top: 100px;
+}
+
+.page-module__fG-llW__input {
+  margin: 30px 0;
+}
+
+.page-module__fG-llW__please_login {
+  text-align: center;
+  width: 100%;
+  height: 500px;
+  padding-top: 200px;
+}
+
+.page-module__fG-llW__text {
+  width: 100px;
+  margin: 20px;
+}
+
+.page-module__fG-llW__nft_img {
+  width: 10px;
+  height: 10px;
+}
+
+/*# sourceMappingURL=web3_web3_simple_demo_web_app_nft_order_page_module_4f533e4a.css.map*/
